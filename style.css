@@ -1,0 +1,25 @@
+body { font-family: 'Times New Roman', Times, serif; background: #edecea; padding: 20px; }
+.menu { margin-bottom: 20px; }
+.menu div { margin-bottom: 20px; }
+button { background: rgb(10, 47, 232); color: #b7d603; border: none; padding: 5px 12px; border-radius: 4px; }
+#cart { list-style-type: none; }
+input[type="text"] { padding: 7px; width: 200px; margin-right: 20px; }
+#logo {
+  width: 40px; /* Adjust size */
+  height: auto;
+  display: block;
+  margin-bottom: 20px;
+}
+h1 { 
+  color: #FFD700; /* Yellow color, you can choose any hex code */
+}
+.menu h2 {
+  color: #1E90FF; /* Dodger Blue color, customize as you like */
+}
+.food-photo {
+  width: 60px;      /* Adjust size as needed */
+  height: auto;
+  vertical-align: middle;
+  margin-right: 10px;
+  border-radius: 6px; /* Optional: rounded corners */
+}
